@@ -1,26 +1,26 @@
 class Stacks < Formula
   desc "Meet Buddy. The Stacks runtime."
   homepage "https://github.com/stacksjs/stacks"
-  version "0.75.718"
+  version "0.75.719"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/stacksjs/stacks/releases/download/v#{version}/buddy-darwin-arm64.zip"
-      sha256 "797f4a3a9ff814920bc32131207f256ab8977a753fac960a6b6e3b19cbac670e"
+      sha256 "d745ea2a1d7cf9494c6338675dd7364a63f7f18b7867b3281c2bd62cd5291824"
     else
       url "https://github.com/stacksjs/stacks/releases/download/v#{version}/buddy-darwin-x64.zip"
-      sha256 "97ea60211029e7d4514b1859f3b95d8b89a909d22cb5fe8acb76f3327593f07c"
+      sha256 "df827bd4dae864cc4f27053011467930400ca17c2d1f76652db51724e33c8eff"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/stacksjs/stacks/releases/download/v#{version}/buddy-linux-arm64.zip"
-      sha256 "9a60c9a363dfa70935900e636e1e1bbe76dc1692998b9b97d039037dc0f335c1"
+      sha256 "0027d215ec01a60a0934ad8dcf552b5fde0ffff912d171e3dfb8ff22d93cb416"
     else
       url "https://github.com/stacksjs/stacks/releases/download/v#{version}/buddy-linux-x64.zip"
-      sha256 "a01e4daa37ff1b1e371c0fd933174e0beb17d3585332d8d2c4e277b35afc927a"
+      sha256 "789081ef44bbbeefce4f6a192d7fc2b93beaa357c5634b9bfd39a50a027286b5"
     end
   end
 
